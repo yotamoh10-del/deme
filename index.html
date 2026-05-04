@@ -3,75 +3,85 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Paws & Tech | החנות החכמה לחיות מחמד</title>
+    <title>Paws & Tech | חנות חכמה לחיות מחמד</title>
     <style>
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background-color: #f4f4f9; color: #333; }
-        header { background-color: #2d3436; color: white; padding: 20px; text-align: center; }
-        nav { display: flex; justify-content: center; background: #636e72; padding: 10px; }
-        nav a { color: white; margin: 0 15px; text-decoration: none; font-weight: bold; }
-        .hero { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); height: 400px; background-size: cover; display: flex; align-items: center; justify-content: center; color: white; text-align: center; }
-        .hero h1 { font-size: 3rem; }
-        .container { padding: 40px; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
-        .product-card { background: white; border-radius: 10px; padding: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); text-align: center; }
-        .product-card img { max-width: 100%; border-radius: 8px; }
-        .product-card h3 { margin: 15px 0; }
-        .price { color: #d63031; font-size: 1.2rem; font-weight: bold; }
-        .btn { display: inline-block; background: #0984e3; color: white; padding: 10px 20px; border-radius: 5px; text-decoration: none; margin-top: 10px; }
-        footer { background: #2d3436; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background-color: #f0f2f5; color: #1c1e21; }
+        header { background-color: #1a1a1a; color: #fff; padding: 25px; text-align: center; border-bottom: 4px solid #00d2ff; }
+        nav { display: flex; justify-content: center; background: #333; padding: 12px; position: sticky; top: 0; z-index: 1000; }
+        nav a { color: #fff; margin: 0 18px; text-decoration: none; font-weight: 500; transition: color 0.3s; }
+        nav a:hover { color: #00d2ff; }
+        .hero { background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1583337130417-3346a1be7dee?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); height: 350px; background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; color: white; text-align: center; }
+        .hero h1 { font-size: 3.5rem; margin: 0; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); }
+        .container { padding: 50px 20px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto; }
+        .product-card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 10px 20px rgba(0,0,0,0.08); text-align: center; transition: transform 0.3s; border: 1px solid #eee; }
+        .product-card:hover { transform: translateY(-10px); }
+        .product-card img { width: 100%; height: 250px; object-fit: cover; }
+        .product-info { padding: 20px; }
+        .product-card h3 { margin: 10px 0; font-size: 1.4rem; color: #2d3436; }
+        .price { color: #00b894; font-size: 1.5rem; font-weight: bold; margin: 10px 0; }
+        .btn { display: inline-block; background: #0984e3; color: white; padding: 12px 25px; border-radius: 30px; text-decoration: none; font-weight: bold; transition: background 0.3s; width: 80%; }
+        .btn:hover { background: #74b9ff; }
+        footer { background: #1a1a1a; color: #ccc; text-align: center; padding: 30px; margin-top: 50px; }
     </style>
 </head>
 <body>
 
 <header>
     <h1>Paws & Tech</h1>
-    <p>הטכנולוגיה הכי מתקדמת לחבר הכי טוב שלכם</p>
+    <p>הדור הבא של מוצרי הנוחות לחיות מחמד</p>
 </header>
 
 <nav>
     <a href="#">דף הבית</a>
-    <a href="#">כל המוצרים</a>
-    <a href="#">מעקב משלוחים</a>
-    <a href="#">צור קשר</a>
+    <a href="#">מבצעים חמים</a>
+    <a href="#">מעקב הזמנות</a>
+    <a href="#">שירות לקוחות</a>
 </nav>
 
 <section class="hero">
     <div>
-        <h1>משדרגים להם את החיים</h1>
-        <p>מוצרים חכמים לכלבים וחתולים במשלוח חינם</p>
+        <h1>רק הטוב ביותר עבורם</h1>
+        <p>משלוחים חינם לכל חלקי הארץ לזמן מוגבל!</p>
     </div>
 </section>
 
 <div class="container">
     <!-- מוצר 1 -->
     <div class="product-card">
-        <img src="https://via.placeholder.com/250x200?text=Smart+Feeder" alt="מתקן האכלה חכם">
-        <h3>מתקן האכלה אוטומטי WiFi</h3>
-        <p>שליטה מלאה מהנייד כולל מצלמה מובנית</p>
-        <p class="price">₪349.00</p>
-        <a href="#" class="btn">הוספה לסל</a>
+        <img src="https://images.unsplash.com/photo-1583947581924-860bda3a36df?auto=format&fit=crop&w=500&q=80" alt="מתקן האכלה">
+        <div class="product-info">
+            <h3>מתקן האכלה WiFi חכם</h3>
+            <p>שליטה מהנייד, תזמון ארוחות ומצלמת HD מובנית לראייה בלילה.</p>
+            <p class="price">₪349.00</p>
+            <a href="#" class="btn">קנו עכשיו</a>
+        </div>
     </div>
 
     <!-- מוצר 2 -->
     <div class="product-card">
-        <img src="https://via.placeholder.com/250x200?text=Water+Fountain" alt="מזרקת מים">
-        <h3>מזרקת מים קריסטל שקטה</h3>
-        <p>פילטר פחם פעיל למים נקיים ובריאים 24/7</p>
-        <p class="price">₪129.00</p>
-        <a href="#" class="btn">הוספה לסל</a>
+        <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=500&q=80" alt="מזרקת מים">
+        <div class="product-info">
+            <h3>מזרקת מים קריסטלית שקטה</h3>
+            <p>מערכת סינון כפולה השומרת על מים טריים ונקיים לאורך כל היום.</p>
+            <p class="price">₪149.00</p>
+            <a href="#" class="btn">קנו עכשיו</a>
+        </div>
     </div>
 
     <!-- מוצר 3 -->
     <div class="product-card">
-        <img src="https://via.placeholder.com/250x200?text=GPS+Tracker" alt="קולר GPS">
-        <h3>קולר GPS חכם נגד אובדן</h3>
-        <p>דעו תמיד איפה החבר שלכם נמצא בזמן אמת</p>
-        <p class="price">₪189.00</p>
-        <a href="#" class="btn">הוספה לסל</a>
+        <img src="https://images.unsplash.com/photo-1601758228041-f3b2795255f1?auto=format&fit=crop&w=500&q=80" alt="קולר GPS">
+        <div class="product-info">
+            <h3>קולר GPS חסין מים</h3>
+            <p>מעקב בזמן אמת אחרי המיקום של הכלב שלכם ישירות לאפליקציה.</p>
+            <p class="price">₪199.00</p>
+            <a href="#" class="btn">קנו עכשיו</a>
+        </div>
     </div>
 </div>
 
 <footer>
-    <p>&copy; 2024 Paws & Tech - כל הזכויות שמורות</p>
+    <p>&copy; 2026 Paws & Tech - הופכים את חיי המחמד לחכמים יותר</p>
 </footer>
 
 </body>
